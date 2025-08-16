@@ -1,0 +1,23 @@
+@font-face {
+  font-family: abc;
+  src: url("Fonts/LibertinusSans-Bold.ttf");
+}
+a.nav-link {
+  color: white !important;
+  font-weight: 500 !important;
+}
+button.navbar-toggler {
+  background-color: white !important;
+}
+
+.imgb {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+div.children {
+  transition: all 0.2s linear;
+}
+.progress {
+  height: 18px !important;
+}
